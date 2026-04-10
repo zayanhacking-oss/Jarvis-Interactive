@@ -66,15 +66,12 @@
   --radius-xl: calc(var(--radius) + 4px);
 }
 
-/* LIGHT MODE */
 :root {
-  --button-outline: rgba(0,0,0, .10);
-  --badge-outline: rgba(0,0,0, .05);
-
+  --button-outline: rgba(0, 0, 0, 0.1);
+  --badge-outline: rgba(0, 0, 0, 0.05);
   --opaque-button-border-intensity: -8;
-  --elevate-1: rgba(0,0,0, .03);
-  --elevate-2: rgba(0,0,0, .08);
-
+  --elevate-1: rgba(0, 0, 0, 0.03);
+  --elevate-2: rgba(0, 0, 0, 0.08);
   --background: 210 50% 98%;
   --foreground: 222 47% 11%;
   --border: 214 32% 91%;
@@ -109,12 +106,10 @@
   --chart-3: 197 37% 24%;
   --chart-4: 43 74% 66%;
   --chart-5: 27 87% 67%;
-
   --app-font-sans: 'Geist', 'Inter', sans-serif;
   --app-font-serif: Georgia, serif;
   --app-font-mono: 'Space Mono', 'Menlo', monospace;
   --radius: 0.5rem;
-
   --sidebar-primary-border: hsl(from hsl(var(--sidebar-primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
   --sidebar-accent-border: hsl(from hsl(var(--sidebar-accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
   --primary-border: hsl(from hsl(var(--primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
@@ -125,14 +120,11 @@
 }
 
 .dark {
-  --button-outline: rgba(255,255,255, .10);
-  --badge-outline: rgba(255,255,255, .05);
-
+  --button-outline: rgba(255, 255, 255, 0.1);
+  --badge-outline: rgba(255, 255, 255, 0.05);
   --opaque-button-border-intensity: 9;
-  --elevate-1: rgba(255,255,255, .04);
-  --elevate-2: rgba(255,255,255, .09);
-
-  /* JARVIS Theme - Deep Navy / Midnight Blue Base */
+  --elevate-1: rgba(255, 255, 255, 0.04);
+  --elevate-2: rgba(255, 255, 255, 0.09);
   --background: 225 35% 7%;
   --foreground: 210 40% 98%;
   --border: 222 30% 16%;
@@ -142,7 +134,7 @@
   --sidebar: 225 40% 5%;
   --sidebar-foreground: 210 40% 98%;
   --sidebar-border: 222 30% 16%;
-  --sidebar-primary: 188 86% 53%; /* Electric Cyan */
+  --sidebar-primary: 188 86% 53%;
   --sidebar-primary-foreground: 225 35% 7%;
   --sidebar-accent: 222 30% 16%;
   --sidebar-accent-foreground: 210 40% 98%;
@@ -150,7 +142,7 @@
   --popover: 225 35% 9%;
   --popover-foreground: 210 40% 98%;
   --popover-border: 222 30% 16%;
-  --primary: 188 86% 53%; /* Electric Cyan */
+  --primary: 188 86% 53%;
   --primary-foreground: 225 35% 7%;
   --secondary: 222 30% 16%;
   --secondary-foreground: 210 40% 98%;
@@ -176,82 +168,69 @@
 
   body {
     @apply font-sans antialiased bg-background text-foreground;
+    background-image: radial-gradient(circle at top, hsl(var(--primary) / 0.12), transparent 32%), linear-gradient(180deg, hsl(var(--background)), hsl(var(--background)) 60%, hsl(var(--background) / 0.98));
   }
 }
 
-/* Scrollbar styles for JARVIS aesthetic */
 ::-webkit-scrollbar {
   width: 6px;
   height: 6px;
 }
+
 ::-webkit-scrollbar-track {
   background: transparent;
 }
+
 ::-webkit-scrollbar-thumb {
   @apply bg-muted-foreground/30 rounded-full;
 }
+
 ::-webkit-scrollbar-thumb:hover {
   @apply bg-muted-foreground/50;
 }
 
 @layer utilities {
-  input[type="search"]::-webkit-search-cancel-button {
-    @apply hidden;
+  .perspective-1200 {
+    perspective: 1200px;
   }
-  [contenteditable][data-placeholder]:empty::before {
-    content: attr(data-placeholder);
-    color: hsl(var(--muted-foreground));
-    pointer-events: none;
-  }
-  .no-default-hover-elevate {}
-  .no-default-active-elevate {}
 
-  .toggle-elevate::before,
-  .toggle-elevate-2::before {
-    content: "";
-    pointer-events: none;
-    position: absolute;
-    inset: 0px;
-    border-radius: inherit;
-    z-index: -1;
+  .transform-3d {
+    transform-style: preserve-3d;
   }
-  .toggle-elevate.toggle-elevated::before {
-    background-color: var(--elevate-2);
+
+  .card-3d {
+    transform: translateZ(0);
+    transition: transform 250ms ease, box-shadow 250ms ease, border-color 250ms ease;
+    box-shadow: 0 18px 50px -28px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.05);
   }
-  .border.toggle-elevate::before {
-    inset: -1px;
+
+  .card-3d:hover {
+    transform: translateY(-6px) rotateX(5deg) rotateY(-4deg);
+    box-shadow: 0 26px 70px -34px rgba(0, 0, 0, 0.7), 0 0 0 1px hsl(var(--primary) / 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.07);
   }
-  .hover-elevate:not(.no-default-hover-elevate),
-  .active-elevate:not(.no-default-active-elevate),
-  .hover-elevate-2:not(.no-default-hover-elevate),
-  .active-elevate-2:not(.no-default-active-elevate) {
+
+  .panel-3d {
     position: relative;
-    z-index: 0;
+    overflow: hidden;
+    border: 1px solid hsl(var(--border) / 0.9);
+    box-shadow: 0 20px 70px -40px rgba(0, 0, 0, 0.9), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+    background: linear-gradient(180deg, hsl(var(--card) / 0.92), hsl(var(--card) / 0.82));
   }
-  .hover-elevate:not(.no-default-hover-elevate)::after,
-  .active-elevate:not(.no-default-active-elevate)::after,
-  .hover-elevate-2:not(.no-default-hover-elevate)::after,
-  .active-elevate-2:not(.no-default-active-elevate)::after {
+
+  .panel-3d::before {
     content: "";
-    pointer-events: none;
     position: absolute;
-    inset: 0px;
-    border-radius: inherit;
-    z-index: 999;
+    inset: 0;
+    background: linear-gradient(135deg, hsl(var(--primary) / 0.16), transparent 32%, transparent 68%, hsl(var(--primary) / 0.08));
+    pointer-events: none;
   }
-  .hover-elevate:hover:not(.no-default-hover-elevate)::after,
-  .active-elevate:active:not(.no-default-active-elevate)::after {
-    background-color: var(--elevate-1);
+
+  .glass-3d {
+    background: linear-gradient(180deg, hsl(var(--card) / 0.86), hsl(var(--card) / 0.72));
+    backdrop-filter: blur(16px);
   }
-  .hover-elevate-2:hover:not(.no-default-hover-elevate)::after,
-  .active-elevate-2:active:not(.no-default-active-elevate)::after {
-    background-color: var(--elevate-2);
-  }
-  .border.hover-elevate:not(.no-hover-interaction-elevate)::after,
-  .border.active-elevate:not(.no-active-interaction-elevate)::after,
-  .border.hover-elevate-2:not(.no-hover-interaction-elevate)::after,
-  .border.active-elevate-2:not(.no-active-interaction-elevate)::after,
-  .border.hover-elevate:not(.no-hover-interaction-elevate)::after {
-    inset: -1px;
+
+  .neon-border {
+    box-shadow: 0 0 0 1px hsl(var(--primary) / 0.25), 0 0 28px hsl(var(--primary) / 0.12);
   }
 }
