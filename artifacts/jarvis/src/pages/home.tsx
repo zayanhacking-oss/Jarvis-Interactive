@@ -3,7 +3,13 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Skeleton } from "@/components/ui/skeleton";
 import { Link } from "wouter";
-import { MessageSquare, NotebookPen, CheckSquare, Wrench, ArrowRight, Zap } from "lucide-react";
+import { MessageSquare, NotebookPen, CheckSquare, Wrench, ArrowRight, Zap, Globe, AppWindow } from "lucide-react";
+
+const quickLaunches = [
+  { title: "Open App", href: "/", icon: AppWindow, description: "Return to the main dashboard" },
+  { title: "Open Web", href: "https://www.google.com", icon: Globe, description: "Launch a web search" },
+  { title: "Open Browser", href: "https://www.google.com", icon: Globe, description: "Open the browser view" },
+];
 
 export default function Home() {
   const { data: conversations, isLoading: loadingConvos } = useListOpenaiConversations();
@@ -159,6 +165,27 @@ export default function Home() {
                 Open utilities
               </Button>
             </Link>
+            <div className="grid gap-2 pt-2">
+              {quickLaunches.map((item) => (
+                <a
+                  key={item.title}
+                  href={item.href}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="flex items-center justify-between rounded-lg border border-border/50 px-4 py-3 hover:border-primary/30 hover:bg-accent/40 transition-colors"
+                  data-testid={`link-${item.title.toLowerCase().replace(/\s+/g, "-")}`}
+                >
+                  <div className="flex items-center gap-3">
+                    <item.icon className="h-4 w-4 text-primary" />
+                    <div>
+                      <p className="text-sm font-medium">{item.title}</p>
+                      <p className="text-xs text-muted-foreground">{item.description}</p>
+                    </div>
+                  </div>
+                  <ArrowRight className="h-4 w-4 text-muted-foreground" />
+                </a>
+              ))}
+            </div>
           </CardContent>
         </Card>
       </div>

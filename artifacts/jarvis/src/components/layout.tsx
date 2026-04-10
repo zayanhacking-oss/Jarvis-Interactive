@@ -1,7 +1,7 @@
 import { Sidebar, SidebarContent, SidebarGroup, SidebarGroupContent, SidebarGroupLabel, SidebarHeader, SidebarMenu, SidebarMenuButton, SidebarMenuItem, SidebarProvider, SidebarTrigger } from "@/components/ui/sidebar";
 import { useTheme } from "@/components/theme-provider";
 import { Link, useLocation } from "wouter";
-import { BrainCircuit, MessageSquare, NotebookPen, CheckSquare, Wrench, Moon, Sun, Monitor } from "lucide-react";
+import { BrainCircuit, MessageSquare, NotebookPen, CheckSquare, Wrench, Moon, Sun, Monitor, AppWindow, Globe } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 const NAV_ITEMS = [
@@ -40,11 +40,7 @@ export function AppLayout({ children }: { children: React.ReactNode }) {
                     const isActive = location === item.url || (item.url !== "/" && location.startsWith(item.url));
                     return (
                       <SidebarMenuItem key={item.title}>
-                        <SidebarMenuButton
-                          asChild
-                          isActive={isActive}
-                          className="font-mono text-sm tracking-wide"
-                        >
+                        <SidebarMenuButton asChild isActive={isActive} className="font-mono text-sm tracking-wide">
                           <Link href={item.url}>
                             <item.icon className="h-4 w-4" />
                             <span>{item.title}</span>
@@ -56,30 +52,29 @@ export function AppLayout({ children }: { children: React.ReactNode }) {
                 </SidebarMenu>
               </SidebarGroupContent>
             </SidebarGroup>
+            <SidebarGroup>
+              <SidebarGroupLabel className="text-xs font-mono uppercase tracking-widest text-muted-foreground">Launch</SidebarGroupLabel>
+              <SidebarGroupContent className="space-y-2 px-2">
+                <a href="/" className="flex items-center justify-between rounded-lg border border-border/50 px-3 py-2 text-sm hover:bg-accent/40 hover:border-primary/30 transition-colors" data-testid="link-open-app">
+                  <span className="flex items-center gap-2"><AppWindow className="h-4 w-4 text-primary" /> Open App</span>
+                </a>
+                <a href="https://www.google.com" target="_blank" rel="noreferrer" className="flex items-center justify-between rounded-lg border border-border/50 px-3 py-2 text-sm hover:bg-accent/40 hover:border-primary/30 transition-colors" data-testid="link-open-web">
+                  <span className="flex items-center gap-2"><Globe className="h-4 w-4 text-primary" /> Open Web</span>
+                </a>
+                <a href="https://www.google.com" target="_blank" rel="noreferrer" className="flex items-center justify-between rounded-lg border border-border/50 px-3 py-2 text-sm hover:bg-accent/40 hover:border-primary/30 transition-colors" data-testid="link-open-browser">
+                  <span className="flex items-center gap-2"><Globe className="h-4 w-4 text-primary" /> Open Browser</span>
+                </a>
+              </SidebarGroupContent>
+            </SidebarGroup>
           </SidebarContent>
           <div className="mt-auto p-4 flex gap-2">
-            <Button
-              variant="outline"
-              size="icon"
-              className={`flex-1 ${theme === "light" ? "bg-accent text-accent-foreground" : ""}`}
-              onClick={() => setTheme("light")}
-            >
+            <Button variant="outline" size="icon" className={`flex-1 ${theme === "light" ? "bg-accent text-accent-foreground" : ""}`} onClick={() => setTheme("light")}>
               <Sun className="h-4 w-4" />
             </Button>
-            <Button
-              variant="outline"
-              size="icon"
-              className={`flex-1 ${theme === "dark" ? "bg-accent text-accent-foreground" : ""}`}
-              onClick={() => setTheme("dark")}
-            >
+            <Button variant="outline" size="icon" className={`flex-1 ${theme === "dark" ? "bg-accent text-accent-foreground" : ""}`} onClick={() => setTheme("dark")}>
               <Moon className="h-4 w-4" />
             </Button>
-            <Button
-              variant="outline"
-              size="icon"
-              className={`flex-1 ${theme === "system" ? "bg-accent text-accent-foreground" : ""}`}
-              onClick={() => setTheme("system")}
-            >
+            <Button variant="outline" size="icon" className={`flex-1 ${theme === "system" ? "bg-accent text-accent-foreground" : ""}`} onClick={() => setTheme("system")}>
               <Monitor className="h-4 w-4" />
             </Button>
           </div>
@@ -96,9 +91,7 @@ export function AppLayout({ children }: { children: React.ReactNode }) {
             </div>
           </header>
           <div className="flex-1 overflow-auto relative z-10 p-6">
-            <div className="max-w-6xl mx-auto h-full">
-              {children}
-            </div>
+            <div className="max-w-6xl mx-auto h-full">{children}</div>
           </div>
         </main>
       </div>
