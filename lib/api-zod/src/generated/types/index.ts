@@ -6,4 +6,20 @@
  * OpenAPI spec version: 0.1.0
  */
 
+export * from "./createNoteBody";
+export * from "./createOpenaiConversationBody";
+export * from "./createTodoBody";
+export * from "./generateOpenaiImageBody";
+export * from "./generateOpenaiImageBodySize";
+export * from "./generateOpenaiImageResponse";
 export * from "./healthStatus";
+export * from "./note";
+export * from "./openaiConversation";
+export * from "./openaiConversationWithMessages";
+export * from "./openaiError";
+export * from "./openaiMessage";
+export * from "./sendOpenaiMessageBody";
+export * from "./sendOpenaiVoiceMessageBody";
+export * from "./todo";
+export * from "./updateNoteBody";
+export * from "./updateTodoBody";

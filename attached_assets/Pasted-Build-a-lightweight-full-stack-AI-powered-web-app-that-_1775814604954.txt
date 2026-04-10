@@ -1,0 +1,106 @@
+Build a lightweight, full-stack AI-powered web app that works within Replit’s free tier limits. Focus on efficiency, minimal API usage, and browser-native features.
+
+TECH STACK:
+- Frontend: React (Vite) + Tailwind CSS
+- Backend: Node.js (Express)
+- Database: SQLite (lightweight, file-based)
+- Use browser APIs whenever possible (avoid paid APIs unless optional)
+
+CORE FEATURES:
+
+1. Speech-to-Text (FREE)
+- Use Web Speech API (browser-based, no cost)
+- Real-time microphone input
+- Start/stop listening button
+- Continuous transcription (where supported)
+- Display live transcript
+- Save transcript locally (SQLite or localStorage)
+
+2. Text-to-Speech (FREE)
+- Use SpeechSynthesis API (built into browser)
+- Voice selection (based on available system voices)
+- Adjustable speed and pitch
+- Play / Pause / Stop controls
+- No external API calls
+
+3. AI CHAT (LOW-COST / OPTIONAL API)
+- Chat UI similar to ChatGPT
+- Use:
+  OPTION A: Free/local model API (if available)
+  OPTION B: OpenAI API with strict usage limits
+- Add fallback "mock AI mode" (predefined responses if no API key)
+- Limit token usage per request
+
+4. UI / UX (LIGHTWEIGHT)
+- Clean dashboard layout
+- Sidebar navigation
+- Dark/light mode toggle
+- Mobile responsive
+- Minimal animations (avoid heavy libraries)
+
+5. USER SYSTEM (OPTIONAL SIMPLIFIED)
+- Basic login system (JWT)
+- OR local session-based user (no signup required)
+- Store minimal user data
+
+6. PRODUCTIVITY TOOLS (FREE)
+Implement multiple small tools WITHOUT heavy AI usage:
+- Notes manager
+- To-do list
+- Voice notes
+- Text summarizer (basic algorithm, not AI-heavy)
+- Word counter
+- Markdown editor
+- Timer / Pomodoro
+- Simple translator (use free API or static dataset)
+
+7. FILE HANDLING (LIMITED)
+- Upload audio files (small size only)
+- Convert speech to text (browser-based if possible)
+- Store files locally (temporary)
+
+8. EXPAND FEATURES (TARGET 200+ MICRO-FEATURES)
+Instead of heavy AI, create MANY small utilities:
+- Text tools (format, case convert, cleaner)
+- Developer tools (JSON formatter, regex tester)
+- Writing helpers (templates, outlines)
+- Study tools (flashcards, quiz generator with static logic)
+- UI tools (color picker, gradient generator)
+- Math tools (basic calculators)
+
+9. PERFORMANCE OPTIMIZATION
+- Avoid large dependencies
+- Lazy load components
+- Cache results locally
+- Limit API calls
+- Use debounce for inputs
+
+10. OFFLINE SUPPORT
+- Use localStorage for saving data
+- Basic offline functionality (PWA optional)
+
+11. SECURITY (BASIC)
+- Input validation
+- Rate limit API calls
+- Protect API keys (env variables)
+
+12. DEPLOYMENT (REPLIT READY)
+- One-click run
+- Clear `.env.example`
+- Simple README
+- No complex setup required
+
+IMPORTANT CONSTRAINTS:
+- MUST run on free Replit plan
+- MINIMIZE or ELIMINATE paid API usage
+- Use browser-native APIs wherever possible
+- Keep memory and CPU usage low
+- Avoid large AI models hosted locally
+
+FINAL GOAL:
+A fast, free, and practical AI voice assistant web app with speech input/output and 200+ lightweight utility features that do not rely heavily on paid services.
+
+OUTPUT:
+- Full working code
+- Setup instructions
+- How to run on Replit (step-by-step)
