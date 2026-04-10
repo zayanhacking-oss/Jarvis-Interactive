@@ -1,0 +1,273 @@
+Build a lightweight but feature-rich AI-powered web app that runs بالكامل on Replit FREE tier, using browser-native APIs wherever possible.
+
+STACK:
+- React (Vite) + Tailwind CSS
+- Node.js (Express)
+- SQLite / localStorage
+- Web Speech API (STT + TTS)
+
+CORE SYSTEMS:
+- Speech-to-Text (browser-based)
+- Text-to-Speech (browser-based)
+- Chat system (low-cost or mock AI fallback)
+- Modular tool-based dashboard
+
+EXPAND TO 300+ MICRO-FEATURES BY ADDING THE FOLLOWING:
+
+========================
+🧠 AI + TEXT TOOLS (50+)
+========================
+- Paraphraser (basic logic)
+- Sentence rewriter
+- Tone changer (formal/casual)
+- Text simplifier
+- Keyword density checker
+- Headline generator
+- Caption generator
+- Hashtag generator
+- Email subject generator
+- Story prompts
+- Dialogue generator
+- Blog outline creator
+- Essay structurer
+- Bullet point generator
+- TL;DR generator
+- FAQ generator
+- Question generator
+- Answer evaluator (rule-based)
+- Text expander
+- Text shrinker
+- Grammar suggestions (basic rules)
+- Readability score
+- Passive voice detector
+- Active voice converter
+- Text comparer
+- Duplicate content checker
+- Random text generator
+- Lorem ipsum generator
+- Name generator
+- Brand name generator
+- Domain name ideas
+- Slogan generator
+- Ad copy generator
+- Product description generator
+- Review generator
+- Testimonial generator
+- Script generator
+- Speech writer
+- Debate assistant
+- Argument builder
+- Quote generator
+- Poetry generator (template-based)
+- Lyrics generator (template-based)
+- Story continuation tool
+- Prompt enhancer
+- Prompt generator
+- Idea brainstorming tool
+
+========================
+💻 DEV TOOLS (40+)
+========================
+- JSON formatter
+- JSON validator
+- XML formatter
+- HTML beautifier
+- CSS minifier
+- JS minifier
+- Code prettifier
+- Regex tester
+- Base64 encoder/decoder
+- URL encoder/decoder
+- Hash generator (SHA, MD5)
+- Diff checker
+- Color converter (HEX/RGB/HSL)
+- Gradient generator
+- Box-shadow generator
+- CSS animation generator
+- Media query tester
+- API tester (basic)
+- HTTP request builder
+- Markdown previewer
+- Code snippet manager
+- Local storage viewer/editor
+- JWT decoder
+- Cron expression generator
+- UUID generator
+- Timestamp converter
+- Unix time converter
+- Text diff viewer
+- CSV to JSON converter
+- JSON to CSV converter
+- SQL formatter
+- Fake data generator
+- Random number generator
+- Password generator
+- Password strength checker
+- Encryption demo tool (basic)
+- Decryption demo tool
+
+========================
+📚 STUDY TOOLS (40+)
+========================
+- Flashcards creator
+- Quiz generator (rule-based)
+- MCQ generator
+- True/false generator
+- Study planner
+- Revision scheduler
+- Notes summarizer (basic)
+- Highlight extractor
+- Concept explainer (template-based)
+- Definition generator
+- Synonym finder (static dataset)
+- Antonym finder
+- Spell checker
+- Reading timer
+- Focus timer
+- Exam countdown
+- Grade calculator
+- GPA calculator
+- Formula sheet maker
+- Mind map generator (basic)
+- Outline generator
+- Lecture notes organizer
+- Bookmark manager
+- Study streak tracker
+- Habit tracker
+- Pomodoro timer
+- Distraction blocker (UI level)
+- Whiteboard (basic canvas)
+- Drawing pad
+- PDF viewer (basic)
+- Text highlighter
+- Annotation tool
+
+========================
+🧰 UTILITY TOOLS (60+)
+========================
+- To-do list
+- Notes app
+- Voice notes
+- Calendar (basic)
+- Event planner
+- Reminder system
+- Alarm clock
+- Stopwatch
+- Countdown timer
+- Unit converter (length, weight, temp)
+- Currency converter (static rates)
+- Percentage calculator
+- Loan calculator
+- BMI calculator
+- Age calculator
+- Random picker
+- Dice roller
+- Coin flip
+- Decision maker
+- Habit tracker
+- Mood tracker
+- Daily journal
+- Password manager (local only)
+- Clipboard manager
+- File renamer
+- File organizer
+- Image resizer (browser-based)
+- Image compressor
+- Image crop tool
+- Screenshot tool
+- Color picker
+- Palette generator
+- QR code generator
+- QR scanner (camera-based)
+- Barcode generator
+- Text to emoji converter
+- Emoji picker
+- Slug generator
+- Case converter
+- Text sorter
+- Duplicate remover
+- Line counter
+- Character counter
+- Word frequency analyzer
+- Random generator suite
+- Name picker wheel
+
+========================
+🎤 VOICE FEATURES (20+)
+========================
+- Voice commands (open tools, navigate)
+- Voice typing in all inputs
+- Read aloud any text
+- Voice-controlled notes
+- Voice reminders
+- Wake word (basic simulation)
+- Voice feedback UI
+- Waveform animation
+- Mic sensitivity control (UI level)
+- Language switching
+- Auto-read responses
+- Voice shortcuts
+- Voice search
+- Dictation mode
+- Hands-free mode
+
+========================
+⚙️ SYSTEM FEATURES (50+)
+========================
+- Dark/light theme
+- Custom themes
+- Layout customization
+- Drag-and-drop widgets
+- Dashboard personalization
+- Tool favorites
+- Tool search
+- Keyboard shortcuts
+- Notifications system
+- Offline mode (localStorage)
+- PWA support
+- Installable app
+- Data export/import
+- Backup/restore
+- Session management
+- Multi-tab sync (local)
+- Usage stats
+- Activity log
+- Error logging
+- Performance monitor (basic)
+- Settings panel
+- Language selector
+- Accessibility options
+- Font size control
+- High contrast mode
+- Sidebar collapse
+- Fullscreen mode
+- Widget resize
+- Auto-save
+- Undo/redo system
+- Help center
+- Onboarding tutorial
+- Tooltips system
+- Feedback form
+- Admin panel (basic)
+- Feature toggles
+- Debug mode
+- API usage limiter
+- Lazy loading
+- Caching system
+
+========================
+
+CONSTRAINTS:
+- Must run on Replit FREE tier
+- Avoid heavy APIs
+- Prefer browser-native features
+- Keep performance optimized
+
+FINAL OUTPUT:
+- Full working app
+- Clean modular code
+- Step-by-step setup
+- Ready to run on Replit
+
+IMPORTANT:
+Generate the project in SMALL STEPS and ensure each step runs before continuing.
